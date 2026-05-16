@@ -1,0 +1,15 @@
+[package]
+name = "homoglyph-detect"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Detect Cyrillic/Greek lookalike chars masquerading as ASCII. For prompt-injection and phishing defense. Zero deps."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/homoglyph-detect"
+homepage = "https://github.com/MukundaKatta/homoglyph-detect"
+documentation = "https://docs.rs/homoglyph-detect"
+readme = "README.md"
+keywords = ["unicode", "homoglyph", "security", "phishing", "sanitize"]
+categories = ["text-processing"]
+exclude = [".github/*", "target/*"]
